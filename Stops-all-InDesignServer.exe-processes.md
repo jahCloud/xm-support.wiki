@@ -1,4 +1,4 @@
-```ps
+```powershell
 stop-process -processname IndesignServer*
 ```
 or
